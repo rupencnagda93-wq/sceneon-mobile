@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "SceneOn",
+    "slug": "sceneon",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "sceneon",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#09090b",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.sceneon.app",
+      "infoPlist": {
+        "LSApplicationQueriesSchemes": ["upi", "tez", "phonepe", "paytmmp", "whatsapp"]
+      }
+    },
+    "android": {
+      "package": "com.sceneon.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#a3e635"
+      },
+      "permissions": ["READ_MEDIA_IMAGES"]
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "SceneOn needs photo access so Treasurers can attach bill receipts to the group ledger."
+        }
+      ]
+    ]
+  }
+}
