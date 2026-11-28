@@ -28,6 +28,11 @@
           "photosPermission": "SceneOn needs photo access so Treasurers can attach bill receipts to the group ledger."
         }
       ]
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "47bf55ee-e79d-41f4-b44e-bd883640dc5b"
+      }
+    }
   }
 }
