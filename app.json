@@ -2,6 +2,7 @@
   "expo": {
     "name": "SceneOn",
     "slug": "sceneon",
+    "owner": "rupencnagdas-team",
     "version": "1.0.0",
     "orientation": "portrait",
     "scheme": "sceneon",
